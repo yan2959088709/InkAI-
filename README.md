@@ -12,7 +12,7 @@
 ![Models](https://img.shields.io/badge/LLM-qwen3.6--plus%20%7C%20deepseek%20%7C%20gpt--4o-blue?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-33%20Agents%20%C2%B7%2042%20Core%20Modules-orange?style=flat-square)
 
-[简介](#简介) · [快速开始](#快速开始) · [系统架构](#系统架构) · [核心机制](#核心机制) · [工程实践](#工程实践) · [项目结构](#项目结构)
+[简介](#简介) · [在线试跑](#在线试跑) · [快速开始](#快速开始) · [系统架构](#系统架构) · [核心机制](#核心机制) · [工程实践](#工程实践) · [项目结构](#项目结构)
 
 </div>
 
@@ -33,6 +33,12 @@ InkAI 是一个面向长篇小说的多智能体创作系统：从一句话的�
 ---
 
 ## 快速开始
+
+### 在线试跑
+
+不想先本地装依赖或填 API Key，可以直接在浏览器中[输入小说计划并试跑 InkAI 章节生成](https://socialistic.ai/zh/skill/writing-yan2959088709-inkai-f32d4a?utm_source=github&utm_medium=readme&utm_campaign=20260520-writing-koc-creators&utm_content=hyperlink)（或上传创意种子/类型/章节稿）。
+
+[![在 Socialistic 上在线试跑 InkAI](https://socialistic.ai/api/embed/writing-yan2959088709-inkai-f32d4a?lang=zh)](https://socialistic.ai/zh/skill/writing-yan2959088709-inkai-f32d4a?utm_source=github&utm_medium=readme&utm_campaign=20260520-writing-koc-creators&utm_content=badge)
 
 ### 环境要求
 
